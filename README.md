@@ -30,6 +30,7 @@ Important data considerations
 ■	The meaning and measurement period of sales targets must be verified before calculating target achievement.
 ■	Shipping duration calculated from order and ship dates must not automatically be described as complete customer delivery time.
 Business area
+
 Sales Performance and Target Achievement
 My assigned business question
 How well is the business performing against its sales targets across the different product divisions?
